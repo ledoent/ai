@@ -4,7 +4,7 @@
 {
     "name": "Ai Oca Mcp",
     "summary": """MCP Interface for Odoo""",
-    "version": "19.0.1.1.1",
+    "version": "20.0.1.0.0",
     "license": "AGPL-3",
     "author": "Dixmit,Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/ai",
@@ -14,11 +14,7 @@
     ],
     "data": [
         "views/menu.xml",
-        "security/ir.model.access.csv",
-        "security/mcp_server_security.xml",
-        "security/mcp_server_key_security.xml",
-        "security/mcp_oauth_client_security.xml",
-        "security/mcp_oauth_token_security.xml",
+        "security/ir.access.csv",
         "views/mcp_server_key_views.xml",
         "views/mcp_oauth_client_views.xml",
         "views/mcp_oauth_token_views.xml",

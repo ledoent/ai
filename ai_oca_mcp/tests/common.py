@@ -61,4 +61,4 @@ class McpHttpCase(HttpCase):
         return result["content"][0]["text"]
 
     def set_param(self, name, value):
-        self.env["ir.config_parameter"].sudo().set_param(name, value)
+        self.env["ir.config_parameter"].sudo().set_str(name, value)

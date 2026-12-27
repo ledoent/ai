@@ -148,7 +148,7 @@ class TestMcpLimits(McpHttpCase):
         )
         settings.execute()
         self.assertEqual(
-            self.env["ir.config_parameter"].get_param(ALLOWED_NETWORKS_PARAM),
+            self.env["ir.config_parameter"].get_str(ALLOWED_NETWORKS_PARAM),
             "10.0.0.0/8 192.0.2.1",
         )
 
@@ -217,7 +217,7 @@ class TestMcpApproval(McpHttpCase):
     def test_tool_taken_off_the_server_after_asking(self):
         token = self._ask()
         # Another tool keeps confirm_action offered.
-        other = self.env.ref("ai_tool.post_message")
+        other = self.tool.copy({"name": "get_other_date"})
         self.server.write(
             {"tool_ids": [(4, other.id)], "confirm_tool_ids": [(6, 0, other.ids)]}
         )

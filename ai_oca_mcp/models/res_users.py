@@ -19,10 +19,3 @@ class ResUsers(models.Model):
         string="MCP Keys",
         readonly=True,
     )
-
-    @property
-    def SELF_READABLE_FIELDS(self):
-        return super().SELF_READABLE_FIELDS + [
-            "mcp_oauth_token_ids",
-            "mcp_server_key_ids",
-        ]

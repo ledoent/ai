@@ -14,14 +14,14 @@
                             string="Add Key"
                             type="action"
                             class="btn-primary"
-                            icon="fa-key"
+                            icon="key"
                             context="{'default_server_id': id}"
                         />
                         <button
                             name="%(ai_oca_mcp.mcp_server_log_action_server_filter)d"
                             string="Show logs"
                             type="action"
-                            icon="fa-list"
+                            icon="format_list_bulleted"
                             class="btn-primary"
                         />
                     </div>
