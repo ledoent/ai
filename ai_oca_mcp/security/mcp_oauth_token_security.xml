@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <odoo noupdate="1">
     <record id="mcp_oauth_token_rule_user" model="ir.rule">
         <field name="name">Mcp OAuth Connection: own connections</field>

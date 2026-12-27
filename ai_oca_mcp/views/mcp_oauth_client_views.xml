@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <!-- Copyright 2026 Dixmit
      License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
 <odoo>
-    <record model="ir.ui.view" id="mcp_oauth_client_view_form">
+    <record id="mcp_oauth_client_view_form" model="ir.ui.view">
         <field name="model">mcp.oauth.client</field>
         <field name="arch" type="xml">
             <form edit="false" create="false">
@@ -39,7 +39,7 @@
         </field>
     </record>
 
-    <record model="ir.ui.view" id="mcp_oauth_client_view_list">
+    <record id="mcp_oauth_client_view_list" model="ir.ui.view">
         <field name="model">mcp.oauth.client</field>
         <field name="arch" type="xml">
             <list create="false" decoration-muted="state == 'rejected'">
@@ -51,7 +51,7 @@
         </field>
     </record>
 
-    <record model="ir.ui.view" id="mcp_oauth_client_view_search">
+    <record id="mcp_oauth_client_view_search" model="ir.ui.view">
         <field name="model">mcp.oauth.client</field>
         <field name="arch" type="xml">
             <search>
@@ -65,13 +65,13 @@
         </field>
     </record>
 
-    <record model="ir.actions.act_window" id="mcp_oauth_client_action">
+    <record id="mcp_oauth_client_action" model="ir.actions.act_window">
         <field name="name">MCP OAuth Clients</field>
         <field name="res_model">mcp.oauth.client</field>
         <field name="view_mode">list,form</field>
     </record>
 
-    <record model="ir.ui.menu" id="mcp_oauth_client_menu">
+    <record id="mcp_oauth_client_menu" model="ir.ui.menu">
         <field name="name">MCP OAuth Clients</field>
         <field name="parent_id" ref="menu_mcp_config" />
         <field name="action" ref="mcp_oauth_client_action" />

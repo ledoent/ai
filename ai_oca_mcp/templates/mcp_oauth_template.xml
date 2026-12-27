@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <!-- Copyright 2026 Dixmit
      License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
 <odoo>
@@ -55,8 +55,8 @@
                     <label for="mcp_server_id" class="form-label">Server</label>
                     <select
                         id="mcp_server_id"
-                        name="server_id"
                         class="form-select"
+                        name="server_id"
                         required="required"
                     >
                         <option value="">Choose a server...</option>
