@@ -1,0 +1,13 @@
+id,name,model_id,group_id/id,operation,domain
+access_mcp_server,access_mcp_server,mcp.server,base.group_system,crud,
+access_mcp_server_user,access_mcp_server_user,mcp.server,base.group_user,r,"['|', ('key_ids.user_id', '=', user.id), ('oauth_token_ids.user_id', '=', user.id)]"
+access_mcp_server_key,access_mcp_server_key,mcp.server.key,base.group_system,crud,
+access_mcp_server_key_user,access_mcp_server_key_user,mcp.server.key,base.group_user,r,"[('user_id', '=', user.id)]"
+access_mcp_server_key_add,access_mcp_server_key_add,mcp.server.key.add,base.group_system,crud,
+access_mcp_server_log,access_mcp_server_log,mcp.server.log,base.group_system,r,
+access_mcp_server_approval,access_mcp_server_approval,mcp.server.approval,base.group_system,rd,
+access_mcp_oauth_client,access_mcp_oauth_client,mcp.oauth.client,base.group_system,crud,
+access_mcp_oauth_client_user,access_mcp_oauth_client_user,mcp.oauth.client,base.group_user,r,"[('state', '=', 'approved')]"
+access_mcp_oauth_token,access_mcp_oauth_token,mcp.oauth.token,base.group_system,rud,
+access_mcp_oauth_token_user,access_mcp_oauth_token_user,mcp.oauth.token,base.group_user,r,"[('user_id', '=', user.id)]"
+access_mcp_oauth_code,access_mcp_oauth_code,mcp.oauth.code,base.group_system,r,
